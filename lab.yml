@@ -1,0 +1,14 @@
+version: 1
+name: ask-krishna
+runtime: node22
+size: small
+build:
+  install: npm ci
+  command: npm run build
+services:
+  web:
+    start: node server.js
+    port: 3000
+    healthcheck: /health
+secrets:
+  - ANTHROPIC_API_KEY

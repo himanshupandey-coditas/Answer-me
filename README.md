@@ -22,6 +22,13 @@ Health check: `GET /health`
 The app does not store or log conversations. Questions are sent to the Anthropic API to write answers.
 Source summaries were written by AI from memory and need checking by someone who knows the texts.
 
-## Still to do
+## Deploy on Coditas Lab
 
-Add `lab.yaml`, following the Coditas Lab documentation.
+`lab.yml` tells the lab how to build and start the app.
+
+1. On https://lab.coditas.net click **New app** and pick this repo, branch `main`.
+2. Set `ANTHROPIC_API_KEY` on the app's Variables tab. Changes take effect on the next deploy.
+3. Deploy. Later pushes to `main` deploy again automatically.
+
+The lab puts no login in front of apps, so anyone with the address can use this one and spend the API key's
+credit. `REQUESTS_PER_MINUTE` limits the rate but not the total. Set a spend limit on the key, or add Potato sign-in.

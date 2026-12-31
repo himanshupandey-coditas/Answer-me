@@ -1,1 +1,10 @@
-{ "name": "ask-krishna", "version": "1.0.0", "private": true, "engines": { "node": ">=20" }, "scripts": { "start": "node server.js" } }
+{
+  "name": "ask-krishna",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node --check server.js && node --check public/guides.js",
+    "start": "node server.js"
+  }
+}
